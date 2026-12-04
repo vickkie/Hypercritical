@@ -1029,7 +1029,7 @@ video {
 }
 #backdrop {
   opacity: 0;
-  transition: opacity 0.3s ease, scale 0.3s ease;
+  transition: opacity 0.001s ease, scale 0.001s ease;
 }
 #backdrop.open {
   opacity: 1;

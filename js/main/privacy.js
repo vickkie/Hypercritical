@@ -162,7 +162,6 @@ document.addEventListener("DOMContentLoaded", function () {
       let sniperCursor = select(".sniper");
       let sniperTarget = select(".snipersvg");
       let sniperTargets = selectAll(["a", "details"]);
-      let root = document.documentElement;
 
       new MouseFollower({
         el: sniperCursor,
@@ -173,7 +172,6 @@ document.addEventListener("DOMContentLoaded", function () {
         sniperTarget.classList.add("rotate-cursorr");
         root.style.setProperty("--sniper-color", "var(--main-sub");
       });
-
     }
   }
 

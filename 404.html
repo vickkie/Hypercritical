@@ -114,7 +114,6 @@
           formatR = getSupportedFormat(gl, gl.RGBA, gl.RGBA, halfFloatTexType);
         }
 
-        ga("send", "event", isWebGL2 ? "webgl2" : "webgl", formatRGBA == null ? "not supported" : "supported");
 
         return {
           gl,
@@ -212,7 +211,6 @@
             {
               fun: () => {
                 window.open("https://github.com/uzi");
-                ga("send", "event", "link button", "github");
               },
             },
             "fun"
@@ -228,7 +226,6 @@
           .add(
             {
               fun: () => {
-                ga("send", "event", "link button", "twitter");
                 window.open("https://twitter.com/PavelDoGreat");
               },
             },
@@ -245,7 +242,6 @@
           .add(
             {
               fun: () => {
-                ga("send", "event", "link button", "discord");
                 window.open("https://discordapp.com/invite/CeqZDDE");
               },
             },
@@ -262,7 +258,6 @@
           .add(
             {
               fun: () => {
-                ga("send", "event", "link button", "app");
                 window.open("http://onelink.to/5b58bn");
               },
             },

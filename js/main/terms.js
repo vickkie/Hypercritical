@@ -114,46 +114,7 @@ new Promise((resolve, reject) => {
     console.error("Failed to load configuration or assign links:", error);
   });
 
-assignExp();
 
-// Group 3: Line Animation
-function lineTimeline(element) {
-  const afterPseudotl = gsap.timeline({
-    defaults: {
-      duration: 3,
-      ease: "power3.out",
-    },
-  });
-
-  afterPseudotl.fromTo(
-    element,
-    {
-      scaleX: 0,
-      opacity: 0,
-      transformOrigin: "left left",
-    },
-    {
-      scaleX: 1,
-      opacity: 1,
-    }
-  );
-
-  return afterPseudotl;
-}
-
-selectAll("[line-trigger]").forEach(function (element) {
-  const lineTrigger = element.getAttribute("line-trigger");
-
-  const linetimeline = lineTimeline(element);
-
-  ScrollTrigger.create({
-    trigger: lineTrigger,
-    start: "top 92%",
-    animation: linetimeline,
-    onEnter: () => linetimeline.play(),
-    onLeaveBack: () => linetimeline.reverse({ duration: 6.5 }),
-  });
-});
 
 //Group 4: show and hide the scroll top button and scroll to top
 
@@ -178,7 +139,7 @@ document.addEventListener("DOMContentLoaded", function () {
       duration: 2,
       delay: 0,
       scrollTo: {
-        y: ".hero-main",
+        y: 0,
       },
       ease: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
     });
@@ -199,7 +160,6 @@ document.addEventListener("DOMContentLoaded", function () {
       let sniperCursor = select(".sniper");
       let sniperTarget = select(".snipersvg");
       let sniperTargets = selectAll(["a", "details"]);
-      let snipedBlack = selectAll(".snipedblack");
       let root = document.documentElement;
 
       new MouseFollower({
@@ -212,14 +172,6 @@ document.addEventListener("DOMContentLoaded", function () {
         root.style.setProperty("--sniper-color", "var(--main-sub");
       });
 
-      snipedBlack.forEach((snipeBlack) => {
-        snipeBlack.addEventListener("mouseenter", () => {
-          root.style.setProperty("--sniper-color", "#000");
-        });
-        snipeBlack.addEventListener("mouseleave", () => {
-          root.style.setProperty("--sniper-color", "var(--main-sub");
-        });
-      });
     }
   }
 

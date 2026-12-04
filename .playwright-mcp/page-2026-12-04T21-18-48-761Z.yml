@@ -1,0 +1,374 @@
+- generic [active] [ref=e1]:
+  - generic:
+    - generic:
+      - heading "Hypercritical ©" [level=2]
+      - heading "Message sent successfuly" [level=3]
+      - paragraph: We will try to process your request as shortly as posible
+      - button "dialog close"
+  - generic: HC
+  - main:
+    - generic [ref=e2]:
+      - generic [ref=e9]: Hypercritical
+      - generic [ref=e10]: 77%
+  - generic [ref=e18]:
+    - generic [ref=e19] [cursor=pointer]: Hypercritical
+    - generic [ref=e20] [cursor=pointer]
+    - img:
+      - generic "arrow"
+      - generic "drop"
+      - generic "menu"
+      - generic "close"
+    - main:
+      - navigation:
+        - generic:
+          - generic:
+            - generic:
+              - link "Home":
+                - /url: index
+              - link "services":
+                - /url: services
+              - link "Work":
+                - /url: works
+              - link "Process":
+                - /url: process
+              - link "studio":
+                - /url: studio
+              - link "Contact":
+                - /url: contact
+            - paragraph: "------------- the important stuff"
+            - paragraph: "------------- Hypercritical studio"
+        - generic:
+          - generic:
+            - link "Hypercritical":
+              - /url: "#"
+        - generic:
+          - generic:
+            - generic:
+              - link "The studio":
+                - /url: studio
+              - link "Privacy":
+                - /url: privacy
+              - link "Terms":
+                - /url: terms
+              - link "••••":
+                - /url: "#"
+              - link "Enter":
+                - /url: https://admin.hypercritical.store
+              - link "Join":
+                - /url: contact
+              - link "•••":
+                - /url: "#"
+        - generic:
+          - generic:
+            - paragraph: "------------- Reach us now"
+            - link "contact button 2":
+              - /url: contact
+              - generic:
+                - img "contact button 2"
+            - generic: ©2024
+        - generic:
+          - generic:
+            - paragraph: "------------- Our socials"
+            - list:
+              - listitem: Instagram
+              - listitem: X
+              - listitem: Github
+              - listitem: Dribble
+        - button "sidemenu button open" [ref=e23] [cursor=pointer]:
+          - generic [ref=e24]: Menu
+        - button "sidemenu button close"
+  - generic [ref=e34]:
+    - generic [ref=e35]:
+      - generic [ref=e37]:
+        - generic [ref=e38]: HYPER
+        - generic [ref=e40]:
+          - generic [ref=e41]: CRITICAL
+          - superscript [ref=e42]:
+            - generic [ref=e43]: •
+      - generic [ref=e44]: (◕‿◕) scroll
+    - img "introduction image" [ref=e45]
+    - generic [ref=e46]:
+      - generic [ref=e47]: いち Who are we
+      - generic [ref=e48]: Hypercritical is a cutting-edge ⚸ digital design and tech studio based in Kenya, specializing in crafting functional digital experiences through web app design..
+      - generic [ref=e50]:
+        - generic [ref=e51]: Founded in , Hypercritical had a clear and noble mission—to empower and uplift businesses. Small or large, local or global, our focus was always on providing the tools and solutions necessary to drive growth, efficiency, and success for you.
+        - button "view all" [ref=e54] [cursor=pointer]:
+          - generic [ref=e55]: More about us
+          - button [ref=e57]
+    - generic [ref=e59]:
+      - generic [ref=e60]: に What we do
+      - generic [ref=e61]: Services
+    - generic [ref=e64]:
+      - paragraph [ref=e65]: "------------- Our services"
+      - generic [ref=e71]:
+        - generic [ref=e72]:
+          - link "web app dev video" [ref=e77] [cursor=pointer]:
+            - /url: "#trakexcel"
+            - img "web dev image" [ref=e80]
+          - paragraph [ref=e81]: Providing our art in creating a modern and scalable website apps, optimizing speed, integrating cloud-based hosting solutions.
+          - generic [ref=e82]: Web App Development
+        - generic [ref=e83]:
+          - link "web design video" [ref=e88] [cursor=pointer]:
+            - /url: "#trakexcel"
+            - img "Branding image" [ref=e90]
+          - paragraph [ref=e91]: We develop professional websites across all industries, focusing on user-friendly design and seamless navigation.
+          - generic [ref=e92]: Website Design
+        - generic [ref=e93]:
+          - link "Branding video" [ref=e98] [cursor=pointer]:
+            - /url: "#trakexcel"
+            - img "brand this" [ref=e100]
+          - paragraph [ref=e101]: Transforming your brand into a compelling and unmistakably recognizable identity worldwide.
+          - generic [ref=e102]: Branding
+        - generic [ref=e103]:
+          - link "Visionary video" [ref=e108] [cursor=pointer]:
+            - /url: "#trakexcel"
+            - img "Backend design image" [ref=e110]
+          - paragraph [ref=e111]: We are committed to fostering innovation, with a primary focus on creating intuitive data visualizations and delivering clear and impactful messaging.
+          - generic [ref=e112]: Visionary innovation
+        - generic [ref=e113]:
+          - link "Backend design animate" [ref=e118] [cursor=pointer]:
+            - /url: "#trakexcel"
+            - img "4" [ref=e120]
+          - paragraph [ref=e121]: Through intuitive data structures and efficient server-side logic, we pave the way for applications that not only meet current needs but are adaptable to future challenges.
+          - generic [ref=e122]: Backend Design
+        - generic [ref=e123]:
+          - link "web security animation" [ref=e128] [cursor=pointer]:
+            - /url: "#trakexcel"
+            - img "web security" [ref=e130]
+          - paragraph [ref=e131]: We provide a comprehensive website overhaul, implementing advanced security features and SSL encryption.
+          - generic [ref=e132]: Web Security
+    - main [ref=e133]:
+      - generic [ref=e134]:
+        - generic [ref=e135]: Your browser does not support the video tag.
+        - generic [ref=e137]:
+          - text: WORKING
+          - generic [ref=e138]:
+            - generic [ref=e139]: W
+            - generic [ref=e140]: O
+            - generic [ref=e141]: R
+            - generic [ref=e142]: L
+            - generic [ref=e143]: D
+            - generic [ref=e144]: W
+            - generic [ref=e145]: I
+            - generic [ref=e146]: D
+            - generic [ref=e147]: E
+          - generic [ref=e148]: Unleash ➺ your potential
+      - generic [ref=e149]:
+        - generic [ref=e153]: さん WHY CHOOSE US
+        - generic [ref=e155]:
+          - group [ref=e156]:
+            - generic "✽ Brand-focused partner?" [ref=e157] [cursor=pointer]
+          - group [ref=e160]:
+            - generic "✽ Approach" [ref=e161] [cursor=pointer]
+          - group [ref=e164]:
+            - generic "✽ Seamless experience" [ref=e165] [cursor=pointer]
+          - group [ref=e168]:
+            - generic "✽ Innovative Design Solutions" [ref=e169] [cursor=pointer]
+          - group [ref=e172]:
+            - generic "✽ Timely Delivery" [ref=e173] [cursor=pointer]
+    - generic [ref=e177]:
+      - generic [ref=e178]:
+        - generic [ref=e179]: FEATURED WORK
+        - button [ref=e181]
+      - link "Zephir Wear 01 Web design and Development 2025" [ref=e185] [cursor=pointer]:
+        - /url: /project#zephir
+        - generic [ref=e186]:
+          - generic [ref=e187]: Zephir Wear
+          - generic [ref=e189]: "01"
+          - generic [ref=e191]: Web design and Development
+        - generic [ref=e192]:
+          - generic [ref=e193]: "2025"
+          - button [ref=e195]
+      - img "Image 2" [ref=e198]
+      - img "Image 2" [ref=e200]
+      - link "Lumina Skin 02 production design and costuming 2020" [ref=e203] [cursor=pointer]:
+        - /url: /project#lumina
+        - generic [ref=e204]:
+          - generic [ref=e205]: Lumina Skin
+          - generic [ref=e207]: "02"
+          - generic [ref=e209]: production design and costuming
+        - generic [ref=e210]:
+          - generic [ref=e211]: "2020"
+          - button [ref=e213]
+    - paragraph [ref=e218]: Explore our portfolio to gain insights into our diverse projects, drawing inspiration for your own artistic vision and needs.
+    - link "All Work" [ref=e220] [cursor=pointer]:
+      - /url: /works
+      - button [ref=e224]
+      - button [ref=e228]
+    - generic [ref=e230]:
+      - generic [ref=e234]:
+        - generic [ref=e235]: get in touch
+        - generic [ref=e236]: get in touch
+      - generic [ref=e238]:
+        - generic [ref=e239]:
+          - generic [ref=e240]: ご Socials and contact
+          - heading "G e t i n T o u c h" [level=2] [ref=e241] [cursor=pointer]:
+            - generic [ref=e242]: G
+            - generic [ref=e243]: e
+            - generic [ref=e244]: t
+            - generic [ref=e245]: i
+            - generic [ref=e246]: "n"
+            - generic [ref=e247]: T
+            - generic [ref=e248]: o
+            - generic [ref=e249]: u
+            - generic [ref=e250]: c
+            - generic [ref=e251]: h
+        - generic [ref=e253]:
+          - generic [ref=e254]: socialnetworks
+          - generic [ref=e255]:
+            - generic "instagram" [ref=e256]:
+              - img "Instagram icon, png, black" [ref=e257]
+            - generic "github" [ref=e258]
+            - generic "linktree" [ref=e259]
+        - generic [ref=e262]:
+          - generic [ref=e263]:
+            - generic [ref=e264]: "Name:"
+            - textbox "Name:" [ref=e265]:
+              - /placeholder: Enter your name
+          - generic [ref=e266]:
+            - generic [ref=e267]: "Email:"
+            - textbox "Email:" [ref=e268]:
+              - /placeholder: Enter email
+          - generic [ref=e269]:
+            - generic [ref=e270]: "type of inquiry:"
+            - generic [ref=e271]:
+              - generic [ref=e272]:
+                - generic [ref=e273]: Web Design
+                - generic [ref=e274] [cursor=pointer]
+                - checkbox "Web-Design" [ref=e275] [cursor=pointer]
+              - generic [ref=e276]:
+                - generic [ref=e277]: SEO
+                - generic [ref=e278] [cursor=pointer]
+                - checkbox "SEO" [ref=e279] [cursor=pointer]
+              - generic [ref=e280]:
+                - generic [ref=e281]: Development
+                - generic [ref=e282] [cursor=pointer]
+                - checkbox "Development" [ref=e283] [cursor=pointer]
+              - generic [ref=e284]:
+                - generic [ref=e285]: Other
+                - generic [ref=e286] [cursor=pointer]
+                - checkbox "Other" [ref=e287] [cursor=pointer]
+          - generic [ref=e288]:
+            - generic [ref=e289]: "Budget:"
+            - generic [ref=e290]:
+              - generic [ref=e291]:
+                - generic [ref=e292]: under $500
+                - radio "under $500" [ref=e293] [cursor=pointer]
+                - generic [ref=e294] [cursor=pointer]
+              - generic [ref=e295]:
+                - generic [ref=e296]: $500-$2k
+                - radio "$500-$2k" [ref=e297] [cursor=pointer]
+                - generic [ref=e298] [cursor=pointer]
+              - generic [ref=e299]:
+                - generic [ref=e300]: $2k- $5k
+                - radio "$2k- $5k" [ref=e301] [cursor=pointer]
+                - generic [ref=e302] [cursor=pointer]
+              - generic [ref=e303]:
+                - generic [ref=e304]: Partnership
+                - radio "Partnership" [ref=e305] [cursor=pointer]
+                - generic [ref=e306] [cursor=pointer]
+          - generic [ref=e307]:
+            - generic [ref=e308]: "Message:"
+            - textbox "Message:" [ref=e309]:
+              - /placeholder: Enter message
+          - generic [ref=e310]:
+            - button "Submit" [ref=e311] [cursor=pointer]
+            - button [ref=e314]
+          - generic [ref=e316]:
+            - text: By submitting this form you have agreed to our
+            - link "terms and services" [ref=e321] [cursor=pointer]:
+              - /url: terms
+    - generic [ref=e322]:
+      - generic [ref=e323]:
+        - text: H
+        - generic [ref=e324]:
+          - text: C
+          - superscript [ref=e325]: ◕
+      - generic [ref=e326]:
+        - generic [ref=e327]:
+          - generic [ref=e328]: SITEMAP
+          - list [ref=e329]:
+            - listitem [ref=e330]:
+              - link "home link" [ref=e331] [cursor=pointer]:
+                - /url: /
+                - text: Home
+            - listitem [ref=e332]:
+              - link "services link" [ref=e333] [cursor=pointer]:
+                - /url: services
+                - text: Services
+            - listitem [ref=e334]:
+              - link "works link" [ref=e335] [cursor=pointer]:
+                - /url: works
+                - text: Works
+            - listitem [ref=e336]:
+              - link "studio link" [ref=e337] [cursor=pointer]:
+                - /url: studio
+                - text: Studio
+            - listitem [ref=e338]:
+              - link "contact-link" [ref=e339] [cursor=pointer]:
+                - /url: contact
+                - text: Contact
+            - listitem [ref=e340]:
+              - link "process-link" [ref=e341] [cursor=pointer]:
+                - /url: process
+                - text: Process
+        - generic [ref=e342]:
+          - generic [ref=e343]: OFFICE
+          - list [ref=e344]:
+            - listitem [ref=e345]: Nairobi, KenyaMeru , Kenya
+            - listitem
+            - listitem [ref=e346]: +254 706-676-569
+            - listitem [ref=e347]: +254 782-757-447
+        - generic [ref=e348]:
+          - generic [ref=e349]: SOCIALS
+          - list [ref=e350]:
+            - listitem [ref=e351]:
+              - link "instagram" [ref=e352] [cursor=pointer]:
+                - /url: ""
+            - listitem [ref=e353]:
+              - link "linktree" [ref=e354] [cursor=pointer]:
+                - /url: ""
+            - listitem [ref=e355]:
+              - link "behance" [ref=e356] [cursor=pointer]:
+                - /url: ""
+            - listitem [ref=e357]:
+              - link "twitter" [ref=e358] [cursor=pointer]:
+                - /url: ""
+            - listitem [ref=e359]:
+              - link "github" [ref=e360] [cursor=pointer]:
+                - /url: ""
+            - listitem [ref=e361]:
+              - link "linkedIn" [ref=e362] [cursor=pointer]:
+                - /url: ""
+        - generic [ref=e363]:
+          - generic [ref=e364]: LEGAL
+          - list [ref=e365]:
+            - listitem [ref=e366]:
+              - link "terms" [ref=e367] [cursor=pointer]:
+                - /url: terms
+                - text: Terms
+            - listitem [ref=e368]:
+              - link "cookies" [ref=e369] [cursor=pointer]:
+                - /url: privacy
+            - listitem [ref=e370]:
+              - link "Privacy policy" [ref=e371] [cursor=pointer]:
+                - /url: privacy
+        - generic [ref=e372]:
+          - generic [ref=e373]: CONTACT
+          - list [ref=e374]:
+            - listitem [ref=e375]: info@hypercritical.studio
+            - listitem [ref=e376]: +254 706-676-569
+            - listitem [ref=e377]: hypercriticalstudio@gmail.com
+        - generic [ref=e378]:
+          - generic [ref=e379]: CAREER
+          - list [ref=e380]:
+            - listitem [ref=e381]: career@hypercritical.studio
+      - generic [ref=e382]:
+        - generic [ref=e383]:
+          - generic [ref=e384]: "@2024 Hypercritical"
+          - generic [ref=e385]: All rights Reserved
+        - generic [ref=e386]:
+          - link "site by ©vickkie" [ref=e388] [cursor=pointer]:
+            - /url: ""
+            - text: site by ©uzitrake
+          - generic [ref=e389]: back to top

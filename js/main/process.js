@@ -129,7 +129,6 @@ new Promise((resolve, reject) => {
     console.error("Failed to load configuration or assign links:", error);
   });
 
-assignExp();
 
 // Group 3: Line Animation
 function lineTimeline(element) {

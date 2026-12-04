@@ -803,113 +803,11 @@ details[open] {
 .bold {
   font-weight: 900;
 }
-.hero-portfolio {
-  background-color: var(--color-black);
-  color: var(--color-bg);
-  display: grid;
-  grid-template-areas: "portfolio-head portfolio-head" "portfolio-text portfolio-trailer";
-  grid-template-columns: 45% 55%;
-  grid-template-rows: auto;
-  min-height: 100vh;
-  padding: 25px;
-  position: relative;
-}
-.portfolio-head {
-  border-bottom: 0.0058vw solid;
-  display: grid;
-  grid-area: portfolio-head;
-  grid-template-columns: 1fr 3fr;
-  padding: 50px 0;
-}
-
-.port-header-label {
-  font-size: inherit;
-  padding-left: 6.2rem;
-  padding-top: 2rem;
-  position: relative;
-  text-align: left;
-}
-.port-header-label:before {
-  align-items: center;
-  border: 0.0058vw solid;
-  border-radius: 100%;
-  content: "よん";
-  display: flex;
-  flex-flow: column;
-  height: 36px;
-  justify-content: center;
-  left: 35px;
-  position: absolute;
-  top: 20px;
-  width: 36px;
-}
-.port-header-text {
-  align-items: center;
-  display: flex;
-  font-size: calc(var(--mid-font) - 0vw);
-  text-align: right;
-}
-.explore-portfolio {
-  display: flex;
-  flex-direction: column;
-  font-size: var(--mid-font);
-  grid-area: portfolio-text;
-  text-align: left;
-  grid-gap: 50px;
-  border-right: 0.0058vw solid;
-  padding: 50px 1rem 0;
-}
-.portfolio-trailer {
-  display: grid;
-  grid-area: portfolio-trailer;
-  grid-template-columns: 1fr;
-  grid-template-rows: 10% 60% 30%;
-  position: relative;
-  grid-row-gap: 0;
-}
-.total-trailers {
-  border-bottom: 0.0058vw solid var(--color-bg);
-  display: flex;
-  flex-direction: column;
-  grid-row-gap: 10px;
-  align-items: center;
-  padding: 25px 0;
-  width: 90%;
-}
-.total-trailers-text {
-  font-size: 1rem;
-}
-.trailer-expla-wrapper {
-  position: relative;
-}
-.trailer-expla {
-  font-family: var(--font-1);
-  font-size: 2.074rem;
-  font-weight: 900;
-  width: 90%;
-}
-.trailer-expla-footer {
-  font-family: var(--font-1);
-  font-size: 1rem;
-  width: 90%;
-}
-.trailerimage {
-  border-radius: 25px;
-  grid-row: 2/3;
-  height: 100%;
-  justify-self: center;
-  overflow: hidden;
-  position: relative;
-  width: 80%;
-}
 .trailerimage img {
   height: 100%;
   object-fit: cover;
   object-position: center center;
   width: 100%;
-}
-.trailer-view-buton {
-  height: 200px;
 }
 @keyframes rotate-inverse {
   0% {
@@ -924,66 +822,11 @@ details[open] {
   mix-blend-mode: difference;
   transform: rotateY(180deg);
 }
-.trailer_controls {
-  display: block;
-  grid-row: 3/4;
-  margin-top: 3.75rem;
-}
-.trailer_button {
-  border: 1px solid;
-  border-radius: 32px;
-  cursor: pointer;
-  display: inline-block;
-  margin: 0 1.25rem;
-  overflow: hidden;
-  padding: 1.25rem 1.5625rem;
-  position: relative;
-  transition: opacity 0.6s cubic-bezier(0.215, 0.61, 0.355, 1), color 0.6s cubic-bezier(0.215, 0.61, 0.355, 1);
-  z-index: 1;
-}
 .trailer_button svg {
   display: block;
   height: 12px;
   width: 20px;
   fill: var(--color-black);
-}
-.trailer_button:before {
-  background-color: var(--main-color);
-  border-radius: 32px;
-  bottom: 0;
-  content: "";
-  left: 0;
-  position: absolute;
-  right: 0;
-  top: 0;
-  transform: scale3d(0, 0, 1);
-  transition: transform 0.3s cubic-bezier(0.215, 0.61, 0.355, 1);
-  z-index: -1;
-}
-.trailer_button:hover.trailer_button:before {
-  transform: scaleX(1);
-}
-.trailer_button:hover.trailer_button {
-  border: none;
-}
-.carousel {
-  display: flex;
-  flex-direction: row;
-  height: 100%;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  position: relative;
-  width: 100%;
-}
-.carouselimage {
-  flex: 0 0 auto;
-  height: 100%;
-  left: 0;
-  object-fit: cover;
-  object-position: center center;
-  top: 0;
-  width: 100%;
 }
 .btn-stack {
   border-color: var(--color-black);
@@ -1502,11 +1345,6 @@ input[type="radio"]:checked + .radio-input {
   .large-h {
     font-family: var(--font-3);
   }
-  .total-trailers {
-    border-bottom: 0.0058vw solid var(--color-bg);
-
-    border-top: 0.0058vw solid var(--color-bg);
-  }
   .footer {
     background-color: var(--color-black);
     color: #fff;
@@ -1530,35 +1368,10 @@ input[type="radio"]:checked + .radio-input {
   .socials-header {
     padding: 40px 10px;
   }
-  .explore-portfolio,
-  .portfolio-footer {
-    border: none;
-  }
-  .hero-portfolio {
-    background-color: var(--color-black);
-    color: var(--color-bg);
-    display: grid;
-    grid-template-areas: "portfolio-head " "portfolio-trailer" "portfolio-text " "portfolio-footer ";
-    grid-template-columns: 1fr;
-    grid-template-rows: auto;
-    min-height: 100vh;
-    padding: 1rem !important;
-  }
-  .trailer-view-buton {
-    height: unset;
-  }
   .margin-buttons {
     align-items: center;
     display: flex;
     justify-content: center;
-  }
-  .trailer-expla {
-    width: 100%;
-  }
-  .total-trailers {
-    font-size: 4rem;
-    text-align: center;
-    width: 100%;
   }
   .introduction {
     grid-template-areas: "introtitle" " introexpla" " introfooter";
@@ -1570,19 +1383,6 @@ input[type="radio"]:checked + .radio-input {
   }
   .desc-wrapper {
     width: 100%;
-  }
-  .portfolio-head {
-    border: none;
-    display: grid;
-    grid-area: portfolio-head;
-    grid-template-columns: 1fr;
-    grid-gap: 70px;
-  }
-  .port-header-text {
-    align-items: center;
-    display: grid;
-    font-size: calc(var(--mid-font));
-    text-align: center;
   }
   .socials-brand:before {
     left: -9px;
@@ -1604,9 +1404,6 @@ input[type="radio"]:checked + .radio-input {
   .multicheck,
   .text-field {
     width: 100%;
-  }
-  .trailer-expla {
-    font-size: 1.9rem !important;
   }
   .introduction {
     padding: 0rem;

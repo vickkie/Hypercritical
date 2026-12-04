@@ -143,7 +143,6 @@ new Promise((resolve, reject) => {
     console.error("Failed to load configuration or assign data:", error);
   });
 
-assignExp();
 
 //GRoup 3: animation on hover of contact emoji
 

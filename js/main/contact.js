@@ -194,9 +194,6 @@ document.getElementById("consultationForm").addEventListener("submit", async fun
     return null;
   };
 
-  document.addEventListener("DOMContentLoaded", () => {
-    countryOrigin();
-  });
 
   fetch("https://hc-api.hypercritical.store/api/consultations", {
     method: "POST",

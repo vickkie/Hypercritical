@@ -34,8 +34,6 @@ let lenis = new Lenis({
   autoResize: true,
 });
 
-lenis.on("scroll", () => {});
-
 function raf(time) {
   lenis.raf(time);
   requestAnimationFrame(raf);
@@ -293,14 +291,6 @@ gsap.registerPlugin(SplitText);
 
 new SplitText(".innerservice", { type: "chars", charsClass: "inner-service2" });
 
-// const splitchars = selectAll(".split-chars");
-
-// splitchars.forEach((splitchar) => {
-//   new SplitText(splitchar, {
-//     type: "chars",
-//     charsClass: "otherchars",
-//   });
-// });
 
 // Group 8: years of experience and data
 function assignExp(config) {

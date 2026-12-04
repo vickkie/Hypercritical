@@ -35,8 +35,6 @@ let lenis = new Lenis({
   autoResize: true,
 });
 
-lenis.on("scroll", () => {});
-
 function raf(time) {
   lenis.raf(time);
   requestAnimationFrame(raf);
@@ -480,11 +478,3 @@ const herolargelogo = select(".lets-make");
 
 new SplitText(herolargelogo, { type: "words", wordsClass: "hero-words" });
 
-const splitchars = selectAll(".split-chars");
-
-splitchars.forEach((splitchar) => {
-  new SplitText(splitchar, {
-    type: "chars",
-    charsClass: "otherchars",
-  });
-});

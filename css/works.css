@@ -1022,7 +1022,7 @@ video {
 }
 
 .work-drawer {
-  transition: transform 1s cubic-bezier(0.76, 0, 0.24, 1);
+  transition: transform 1s cubic-bezier(0.455, 0.03, 0.515, 0.955);
 }
 .work-drawer.open {
   transform: translate(0, 0);

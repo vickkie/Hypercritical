@@ -30,6 +30,13 @@
 
       this.DOM.menuUzilink = this.DOM.el.querySelector(".menuUzi__item-link");
     }
+    refresh() {
+      this.DOM.items = Array.from(this.DOM.el.querySelectorAll(".menuUzi__item"));
+      this.itemsTotal = this.DOM.items.length;
+      this.DOM.mainLinks = this.DOM.el.querySelectorAll(".mainmenuUzi > a.mainmenuUzi__item");
+      this.DOM.sidemenuUziLinks = this.DOM.el.querySelectorAll(".sidemenuUzi span.sidemenuUzi__item-inner");
+      this.DOM.menuUzilink = this.DOM.el.querySelector(".menuUzi__item-link");
+    }
     // Open the menuUzi.
     open() {
       this.toggle("open");
@@ -158,8 +165,20 @@
       });
     }
   }
-  // Initialize the menuUzi.
-  const menuUzi = new MenuUzi(document.querySelector("nav.menuUzi"));
+  // Initialize the menuUzi. React-rendered sidemenu content mounts after this
+  // script runs, so MultiMenu.jsx calls window.initMenuUzi once mounted; the
+  // load fallback covers pages where the menu bundle fails. Re-calling only
+  // refreshes queried elements without re-binding controls.
+  window.initMenuUzi = () => {
+    const nav = document.querySelector("nav.menuUzi");
+    if (!nav) return;
+    if (!window.__hcMenuUzi) {
+      window.__hcMenuUzi = new MenuUzi(nav);
+    } else {
+      window.__hcMenuUzi.refresh();
+    }
+  };
+  window.addEventListener("load", () => setTimeout(window.initMenuUzi, 1200));
 
   // Preload images.
   imagesLoaded(document.querySelector(".background"), { background: true }, () =>

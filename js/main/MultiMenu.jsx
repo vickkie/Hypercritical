@@ -1,14 +1,12 @@
 import React from "react";
 import { createRoot } from "react-dom/client";
-import Multimenu from "./projects/multimenu";
 
 class UziMenu extends React.Component {
   constructor(props) {
     super(props);
     this.state = {
       isMounted: false,
-      windowWidth: window.innerWidth,
-      menuKey: 0,
+      isPhone: window.innerWidth <= 768,
     };
   }
 
@@ -17,6 +15,11 @@ class UziMenu extends React.Component {
   componentDidMount() {
     this.setState({ isMounted: true });
     window.addEventListener("resize", this.handleResize);
+    window.initMenuUzi && window.initMenuUzi();
+  }
+
+  componentDidUpdate() {
+    window.initMenuUzi && window.initMenuUzi();
   }
 
   componentWillUnmount() {
@@ -24,18 +27,17 @@ class UziMenu extends React.Component {
   }
 
   handleResize = () => {
-    // simple counter as the key
-    this.setState((prevState) => ({
-      windowWidth: window.innerWidth,
-      menuKey: prevState.menuKey + 1, // Increment the key
-    }));
+    const isPhone = window.innerWidth <= 768;
+    if (isPhone !== this.state.isPhone) {
+      this.setState({ isPhone });
+    }
   };
 
   render() {
     const LaptopMenu = () => {
       return (
         <>
-          <div className="sidemenuUzi" key={this.state.menuKey}>
+          <div className="sidemenuUzi">
             <a href="studio" className="sidemenuUzi__item transit" data-cursor="-medium -exclusion">
               <span className="sidemenuUzi__item-inner">The studio</span>
             </a>{" "}
@@ -133,14 +135,8 @@ class UziMenu extends React.Component {
       );
     };
 
-    //?Important to give gsap time to animate menu
-
-    setTimeout(() => {
-      Multimenu();
-    }, 1000);
-
     // Determine which component to render based on window width
-    const ComponentToRender = this.state.windowWidth > 768 ? LaptopMenu : PhoneMenu;
+    const ComponentToRender = this.state.isPhone ? PhoneMenu : LaptopMenu;
 
     // console.log("isMounted");
 

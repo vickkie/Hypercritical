@@ -1507,3 +1507,11 @@ p.campaign-info.progress-value {
 .designer-svg {
   transform: scale(0.7);
 }
+
+.partner-modal {
+  transition: opacity 0.3s ease, scale 0.3s ease;
+}
+.partner-modal.open {
+  scale: 1;
+  opacity: 1;
+}

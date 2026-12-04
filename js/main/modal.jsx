@@ -15,6 +15,7 @@ class PartnerModalApp extends React.Component {
   componentDidMount() {
     document.querySelectorAll(".partner").forEach((button) => {
       button.addEventListener("click", (event) => {
+        event.preventDefault();
         const partnerData = {
           heading: event.target.closest(".partner").dataset.heading,
           intro: event.target.closest(".partner").dataset.intro,
@@ -29,6 +30,7 @@ class PartnerModalApp extends React.Component {
     });
     document.querySelectorAll(".designer").forEach((button) => {
       button.addEventListener("click", (event) => {
+        event.preventDefault();
         const partnerData = {
           heading: event.target.closest(".designer").dataset.heading,
           intro: event.target.closest(".designer").dataset.intro,
@@ -42,6 +44,19 @@ class PartnerModalApp extends React.Component {
       });
     });
     window.addEventListener("resize", this.handleResize);
+
+    const container = document.getElementById("partner-modal");
+    if (container) {
+      container.addEventListener("click", (event) => {
+        if (event.target === container) this.closeModal();
+      });
+    }
+  }
+
+  componentDidUpdate(prevProps, prevState) {
+    if (this.state.isDrawerOpen === prevState.isDrawerOpen) return;
+    const container = document.getElementById("partner-modal");
+    if (container) container.classList.toggle("open", this.state.isDrawerOpen);
   }
 
   handleResize = () => {
@@ -53,25 +68,7 @@ class PartnerModalApp extends React.Component {
   };
 
   closeModal = () => {
-    gsap
-      .timeline({ defaults: { ease: "power4.inOut" } })
-      .addLabel("start", "+=0")
-      .to(
-        ".partner-modal",
-        {
-          duration: 0.1,
-          opacity: 0,
-        },
-        "start"
-      )
-      .to(
-        ".partner-modal",
-        {
-          duration: 0.3,
-          scale: 0,
-        },
-        "start"
-      );
+    this.setState({ isDrawerOpen: false });
   };
 
   componentWillUnmount() {

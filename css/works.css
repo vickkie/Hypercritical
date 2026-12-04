@@ -1020,3 +1020,18 @@ video {
 .rotate180 {
   transform: rotate(180deg);
 }
+
+.work-drawer {
+  transition: transform 1s cubic-bezier(0.76, 0, 0.24, 1);
+}
+.work-drawer.open {
+  transform: translate(0, 0);
+}
+#backdrop {
+  opacity: 0;
+  transition: opacity 0.3s ease, scale 0.3s ease;
+}
+#backdrop.open {
+  opacity: 1;
+  scale: 1;
+}

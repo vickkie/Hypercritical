@@ -13,6 +13,10 @@ class App extends React.Component {
   }
 
   componentDidMount() {
+    const backdrop = document.getElementById("backdrop");
+    if (backdrop) {
+      backdrop.addEventListener("click", this.closeDrawer);
+    }
     document.querySelectorAll(".work-tile").forEach((button) => {
       button.addEventListener("click", (event) => {
         // console.log(`clicked-${i}`);
@@ -31,6 +35,23 @@ class App extends React.Component {
       });
     });
     window.addEventListener("resize", this.handleResize);
+  }
+
+  closeDrawer = () => {
+    this.setState({ isDrawerOpen: false });
+  };
+
+  componentDidUpdate(prevProps, prevState) {
+    if (this.state.isDrawerOpen === prevState.isDrawerOpen) return;
+    const backdrop = document.getElementById("backdrop");
+    if (this.state.isDrawerOpen) {
+      window.hcLenis && window.hcLenis.stop();
+    } else {
+      window.hcLenis && window.hcLenis.start();
+      const wrapper = document.querySelector(".drawer-wrapper");
+      if (wrapper) wrapper.scrollTop = 0;
+    }
+    if (backdrop) backdrop.classList.toggle("open", this.state.isDrawerOpen);
   }
 
   handleResize = () => {
